@@ -1,0 +1,166 @@
+/* Simple centered card container */
+.success-page-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  z-index: 1000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.success-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Simple white card */
+.success-content {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Simple hover effect */
+.success-content:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Simple icon */
+.success-icon-wrapper {
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-text-content {
+  margin-bottom: 30px;
+}
+
+.success-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #10B981;
+  margin-bottom: 15px;
+}
+
+.success-message {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+.success-description {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0 auto;
+}
+
+.success-actions {
+  margin-bottom: 20px;
+}
+
+.success-btn {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  background: #10B981;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.success-btn:hover {
+  background: #059669;
+  transform: translateY(-1px);
+}
+
+.btn-icon {
+  margin-right: 6px;
+}
+
+.success-timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.timer-dot {
+  width: 6px;
+  height: 6px;
+  background: #10B981;
+  border-radius: 50%;
+}
+
+.success-timer p {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Simple animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .success-content {
+    padding: 30px 20px;
+    max-width: 400px;
+  }
+  
+  .success-title {
+    font-size: 1.8rem;
+  }
+  
+  .success-message {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .success-content {
+    padding: 25px 15px;
+    max-width: 350px;
+  }
+  
+  .success-title {
+    font-size: 1.6rem;
+  }
+  
+  .success-message {
+    font-size: 1rem;
+  }
+}
